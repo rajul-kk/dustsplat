@@ -1,0 +1,47 @@
+{
+ "k": 1800,
+ "seed": 0,
+ "control": true,
+ "stars": 29626,
+ "hidden": 6078,
+ "validation": {
+  "median_error": 0.028752148151397705,
+  "rms": 0.09571177820674322,
+  "chi2": 2.9951612581258296,
+  "median_error_near": 0.048059411346912384,
+  "median_error_far": 0.027008473873138428
+ },
+ "ours": {
+  "median_error": 0.029061011970043182,
+  "rms": 0.08637638536630159,
+  "chi2": 2.8912726169863494,
+  "median_error_near": 0.04983238875865936,
+  "median_error_far": 0.027338340878486633
+ },
+ "nearest_stars": {
+  "median_error": 0.034782849438488486,
+  "rms": 0.10069224335948444,
+  "chi2": 3.854261646384963,
+  "median_error_near": 0.06914709582924844,
+  "median_error_far": 0.03211140856146813
+ },
+ "published_map": {
+  "median_error": 0.028554048389196396,
+  "rms": 0.0717062000071362,
+  "chi2": 2.6851909368183424,
+  "median_error_near": 0.02051474153995514,
+  "median_error_far": 0.029832005500793457
+ },
+ "versus_published": {
+  "difference": 0.0005069635808467865,
+  "low": -0.0005085144191980362,
+  "high": 0.0015440015122294424
+ },
+ "versus_published_near": {
+  "difference": 0.029317647218704224,
+  "low": 0.024199358839541673,
+  "high": 0.03647101912647485
+ },
+ "hidden_near": 715,
+ "seconds": 102
+}
