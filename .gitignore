@@ -3,12 +3,3 @@ __pycache__/
 /data/
 /runs/*.npz
 /runs/*.pt
-
-# working notes
-/tasks.json*
-/goals.md
-/ambitions.md
-/context*.md
-/decisions.md
-/handoff*.md
-/ideas.md
