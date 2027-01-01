@@ -15,3 +15,5 @@ python -m dust --control --out runs/dust_control.json
 The Perseus stars (17 MB) are downloaded from Zenodo 10658339 (CC-BY 4.0) on the first run.
 
 Design, results so far and planned gates: [DESIGN.md](DESIGN.md).
+
+Licence: [BSD 3-Clause](LICENSE).
