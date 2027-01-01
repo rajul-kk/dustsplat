@@ -65,7 +65,7 @@ Perseus is development data: settings were tuned on it.
 
 A failed gate is recorded, not rerun.
 
-Lints checked: like is compared with like, same stars and same scoring (A4); units and geometry are fixed once
+Checked: like is compared with like, same stars and same scoring (A4); units and geometry are fixed once
 and tested (A3, A23); logic sits in the packages (A6, A7, A8); cost is measured again at scale (A10); downloads fail
 loudly (A13); tiles are separate jobs that can resume (A16, A17); Kaggle proves parity first (A18); numbers here come
 from `runs/` (A25, A37); gated files are loaded before registration (A26); noise uses the bar's own average (A31).
